@@ -1,0 +1,248 @@
+{
+  "updated": "2026-08-20",
+  "total_weeks": 4,
+  "weeks": [
+    {
+      "id": "2026-W34",
+      "title": "睡眠赛道周报 W34",
+      "date": "2026-08-17",
+      "end": "2026-08-23",
+      "url": "2026-W34.html",
+      "lead": "FDA 批准首款 orexin 通路 NT1 新药（机制治疗拐点）；Eight Sleep 19999 元入华锚定高端，国内智能床价格战 6999-10000+ 三档全面开打；儿童睡眠数据提示\"家庭睡眠\"成为新决策单元。",
+      "card_count": 10,
+      "cards": [
+        {
+          "title": "FDA 批准 Orzeyful（oveporexton）——首款针对 1 型发作性睡病的 OX2R 激动剂",
+          "source": "AASM · FDA",
+          "summary": "8月5日 Takeda 宣布 FDA 批准 Orzeyful（口服 OX2R 激动剂，每日两次），用于成人 1 型发作性睡病（NT1）全症状治疗。这是首个作用于食欲素通路、而非单一症状的 NT1 药物。",
+          "tag": "S"
+        },
+        {
+          "title": "Sleep in America 2026 Poll：44% 美国儿童睡眠不足，家长普遍低估孩子睡眠需求",
+          "source": "National Sleep Foundation",
+          "summary": "NSF 年度调查（针对 0-13 岁儿童家庭）发现：44% 儿童睡眠不足；95% 受访家长承认孩子睡眠影响全家作息；约 80% 家长因孩子睡不好而自身睡眠被打断。",
+          "tag": "A"
+        },
+        {
+          "title": "SLEEP 2026 大会要点：orexin 类药物井喷，&#x27;患者声音&#x27;进入指南制定",
+          "source": "Sleep Review / DocWire",
+          "summary": "SLEEP 2026（巴尔的摩）核心议题：近 6 家公司推进 orexin-2 激动剂管线；NT2 与 IH 领域不再被忽视；大会首次系统性引入患者代表参与指南讨论。",
+          "tag": "A"
+        },
+        {
+          "title": "Eight Sleep 估值 15 亿美元，4 月入华，起售价 19999 元",
+          "source": "投中网 / 动脉网",
+          "summary": "Eight Sleep 完成 D 轮 1 亿美元（红杉中国领投）+ 战略融资 5000 万美元，估值 15 亿美元，现金流已转正。核心壁垒是 10 亿+ 小时睡眠数据训练的 AI 调节引擎。",
+          "tag": "S"
+        },
+        {
+          "title": "智能床垫价格战开打：8H 6999、慕思 8999、麒盛/喜临门 10000+",
+          "source": "中国企业家品牌 / 澎湃",
+          "summary": "慕思鸿蒙智选 Pro H-DESIGN 下探至 8999 元；喜临门 H300 与清华合作&#x27;具身睡眠智能体&#x27;，首日销售额破 1.18 亿；小米生态链 8H 众筹 6999 元起。三种打法：传统巨头上探智能、技术派死磕算法、生态链走性价比。",
+          "tag": "A"
+        },
+        {
+          "title": "新奈 Synaire 完成数千万元 Pre-A 轮融资，切入&#x27;睡眠呼吸稳定性&#x27;空白",
+          "source": "动脉网 / 医药魔方",
+          "summary": "水木创投领投，华盖资本/包河创投追投。新奈切入家用呼吸机（医疗重）和可穿戴监测（轻）之间的&#x27;空白地带&#x27;——轻中度打鼾、睡浅、夜醒人群。",
+          "tag": "B"
+        },
+        {
+          "title": "Apple Watch vs Oura 睡眠追踪精度：付费研究 vs 独立研究结论打架",
+          "source": "Kinja / SLEEP Advances",
+          "summary": "Oura 资助的 Brigham 2024 研究：Oura Ring Gen 3 kappa 0.65，领先 Apple Watch 0.60。安特卫普大学 2025 SLEEP Advances 独立研究（无 Oura 参评）：Apple Watch Series 8 kappa 0.53 居首；Oura 根本没进测试组。",
+          "tag": "A"
+        },
+        {
+          "title": "Withings Sleep RX 临床版 vs 消费版：130 美元消费款未获 FDA 认证",
+          "source": "YouTube / Wareable",
+          "summary": "Withings 推出&#x27;床下垫&#x27;形态睡眠监测器，130 美元消费版做趋势监测；临床版 Sleep RX 需处方。监管路径与 Apple Watch 呼吸暂停通知异曲同工——消费类做筛查，临床类做诊断。",
+          "tag": "B"
+        },
+        {
+          "title": "中国医药教育协会年会（北京）提出&#x27;睡眠健康管理联合体&#x27;模式",
+          "source": "动脉网 / 新睡眠 keesleep",
+          "summary": "王英为提出&#x27;医院出方案、平台供工具、驿站做执行、数据回医院&#x27;的院外管理闭环。杏林康云同期发布&#x27;智慧健康驿站&#x27;一体化解决方案。",
+          "tag": "A"
+        },
+        {
+          "title": "杭州睡眠障碍学术年会：VR 医疗器械化睡眠治疗方案落地",
+          "source": "新睡眠 keesleep",
+          "summary": "VR 设备正式进入医疗器械注册路径，用于非药物数字化睡眠治疗。中科院查新认证九大类睡眠干预技术体系，补齐非医疗睡眠服务标准。",
+          "tag": "B"
+        }
+      ]
+    },
+    {
+      "id": "2026-W33",
+      "title": "睡眠赛道周报 W33",
+      "date": "2026-08-10",
+      "end": "2026-08-16",
+      "url": "2026-W33.html",
+      "lead": "《2026 中国优质睡眠白皮书》西普会发布，连锁药房下场抢失眠规范诊疗蛋糕；WBUR 整期聚焦本地 AI 睡眠初创；艾媒咨询预测 2027 年中国睡眠经济规模破 6500 亿。",
+      "card_count": 4,
+      "cards": [
+        {
+          "title": "艾媒咨询《2026 中国睡眠健康产品创新及消费洞察报告》：睡眠经济迈向万亿",
+          "source": "艾媒咨询 iiMedia",
+          "summary": "报告界定睡眠经济 = 睡眠家居 + 助眠科技 + 睡眠服务三大板块。核心数据：成年人失眠率超 38%、九成以上居民曾受睡眠困扰，2027 年中国睡眠经济规模预计突破 6500 亿元，2030 年看向 7900 亿-1.2 万亿。",
+          "tag": "A"
+        },
+        {
+          "title": "《2026 中国优质睡眠白皮书》西普会发布：零售连锁药房下场抢&#x27;失眠规范诊疗&#x27;蛋糕",
+          "source": "证券日报 / 央视网 / 光明网",
+          "summary": "国内医药零售端第一次大规模联合发布睡眠白皮书——益丰、老百姓、大参林等 10 家连锁药房 + 中康科技，基于 1300 余名患者调研 + 百余位睡眠/神经内科专家观点，聚焦&#x27;失眠规范诊疗 + 院外管理路径&#x27;。信号意义：失眠从&#x27;看医生开药&#x27;正在向&#x27;药房/院外健康服务&#x27;迁移。",
+          "tag": "S"
+        },
+        {
+          "title": "WBUR：美国本地 AI 睡眠初创集体押注&#x27;睡眠科技&#x27;赛道",
+          "source": "WBUR Up Next（NPR 波士顿公共电台）",
+          "summary": "NPR 旗下公共电台整期节目聚焦&#x27;本地初创押注睡眠科技&#x27;——做耳塞、头带、睡眠眼罩的创业公司。虽是美国地方视角，但恰好在&#x27;睡眠硬件创业&#x27;这个 Leo 反复讲的叙事上形成一个真实样本。",
+          "tag": "S"
+        },
+        {
+          "title": "Amae Health × Google Health Enterprise：穿戴数据预测 SMI 发作",
+          "source": "MobiHealthNews",
+          "summary": "B2B 严肃医疗穿戴合作新案例——Fitbit 设备数据 + Google Health 平台 + Amae 临床医生，三方共建 SMI（重度精神疾病）预测模型。",
+          "tag": "A"
+        }
+      ]
+    },
+    {
+      "id": "2026-W32",
+      "title": "睡眠赛道周报 W32",
+      "date": "2026-08-03",
+      "end": "2026-08-09",
+      "url": "2026-W32.html",
+      "lead": "岩山 LumiSleep D1 在 WAIC 亮相，国内首款消费级脑电睡眠仪临近上市；ResMed 单日跌 6% 警示行业拐点；智能婴儿监视器被 NYT 点名为&#x27;AI 监控焦虑&#x27;新前沿。",
+      "card_count": 10,
+      "cards": [
+        {
+          "title": "NEUSLeeP 超声贴片：不手术不吃药，帮人提前 43 分钟进入 REM 睡眠",
+          "source": "ScienceDaily / UT Austin / Nature Communications",
+          "summary": "德州奥斯汀分校团队研发的柔软贴片 NEUSLeeP，用柔和超声+电极刺激深脑区、实时监测脑电。28 人测试：参与者平均提前 43 分钟进入 REM、REM 时长增加约 16 分钟。原始研究 6 月发表于 Nature Communications。",
+          "tag": "A"
+        },
+        {
+          "title": "NextSense 耳戴 EEG：从耳道做连续睡眠脑电监测",
+          "source": "Athletech News",
+          "summary": "NextSense 正在做耳戴（in-ear）EEG 连续脑电监测——比头带更隐形、比手表更准，是&#x27;睡眠 EEG 大众化&#x27;路径上的关键玩家。CEO Jonathan Berent 明确表态：从基础睡眠追踪转向 AI 解读的连续健康记录。",
+          "tag": "A"
+        },
+        {
+          "title": "主动科技 3.3 亿天使轮：临港实验室孵化的侵入式 BCI，1024 通道创中国纪录",
+          "source": "动脉网 / AgeClub",
+          "summary": "刷新中国脑机接口天使轮融资纪录（3.3 亿元）。主动科技 2026 年 2 月成立，临港实验室孵化，专注侵入式 BCI 全链路，核心产品&#x27;天枢&#x27;运动脑机接口达 1024 通道，2025 年 11 月获国内首个同规格系统型检报告，即将启动临床试验。资本+政策+临床三重叠加。",
+          "tag": "S"
+        },
+        {
+          "title": "ResMed 股价单日跌 6%：2027 销量预期下调，Apple Watch 反而成了救命稻草",
+          "source": "Reuters / WHTC",
+          "summary": "全球睡眠呼吸暂停设备老大 ResMed 季度盈利超预期，但 2027 财年销售指引疲软，股价单日下跌约 6%。CFO 明说&#x27;不能再用生产率抵消通胀了&#x27;。但 Reuters 援引分析师观点：Apple Watch 睡眠呼吸暂停检测会持续把潜在患者推进诊断漏斗，反而对 ResMed 长期利好。",
+          "tag": "S"
+        },
+        {
+          "title": "2026 上半年中国脑机接口融资复盘：47 笔、53.8 亿元，占过去 13 年总额近六成",
+          "source": "科技区角 / IT 桔子",
+          "summary": "2026 上半年国内 BCI 赛道 47 笔融资、披露总额超 53.8 亿，强脑科技 20 亿 B+ 轮断层领跑。&#x27;脑机接口&#x27;首入政府工作报告。",
+          "tag": "B"
+        },
+        {
+          "title": "岩山科技 LumiSleep D1：WAIC 2026 亮相的非侵入式脑电睡眠仪，下半年上市",
+          "source": "网易科技 / ITHeat",
+          "summary": "岩山科技旗下 LumiMind 品牌首款消费级产品——7 通道柔性干电极脑电头带 + 本地脑电算法 + 实时音频反馈——WAIC 2026 现场演示，预计 H2 正式上市。这是国内&#x27;非侵入式 BCI + 睡眠&#x27;从概念走向 SKU 的标志性事件。",
+          "tag": "S"
+        },
+        {
+          "title": "Wareable Oura Ring 5 评测：&#x27;睡眠追踪的新黄金标准&#x27;",
+          "source": "Wareable",
+          "summary": "Oura Ring 5 被 Wareable 评为睡眠分期准确率第一梯队——能精准区分&#x27;睡着&#x27;和&#x27;在床上但醒着&#x27;这个最难的算法场景。这给了 Oura 一次权威背书，也给国产智能戒指赛道（华米/小米/荣耀）一次对照基准。",
+          "tag": "A"
+        },
+        {
+          "title": "NYT 8/2 评论：Nanit/Owlet 智能婴儿监视器 = &#x27;宝宝的第一套 AI 监控系统&#x27;",
+          "source": "NYT Business",
+          "summary": "NYT 把&#x27;AI 监控焦虑&#x27;延伸到母婴场景（Nanit 摄像头 + Owlet 脚环 + 胸带呼吸监测）。用词：&#x27;sweat-inducing data dashboards for the perpetually anxious&#x27;。",
+          "tag": "A"
+        },
+        {
+          "title": "WHOOP 新 CMO DJ van Hameren：把品牌从 lifespan 转向 healthspan",
+          "source": "Forbes",
+          "summary": "WHOOP 品牌战略信号——从&#x27;活得长&#x27;转向&#x27;活得好&#x27;，核心是把连续数据（运动+恢复+睡眠）转化为 actionable 洞察。",
+          "tag": "B"
+        },
+        {
+          "title": "MedCity News 8/5：健康科技承诺简化生活，为什么反而让用户更累？",
+          "source": "MedCity News",
+          "summary": "穿戴数据过载导致用户焦虑——可穿戴小到戒指、大到智能手表，承诺&#x27;更简单的健康&#x27;，反而制造了新的&#x27;数字负担&#x27;。与 Leo 一直讲的&#x27;睡眠监测不等于睡眠改善&#x27;同一条线。",
+          "tag": "A"
+        }
+      ]
+    },
+    {
+      "id": "2026-W31",
+      "title": "睡眠赛道周报 W31",
+      "date": "2026-07-27",
+      "end": "2026-08-02",
+      "url": "2026-W31.html",
+      "lead": "orthosomnia 焦虑首次破圈 + REM 心跳机制双发重磅;Samsung Galaxy Ring FDA 拿证开启戒指赛道合规竞争",
+      "card_count": 9,
+      "cards": [
+        {
+          "title": "Current Biology：REM 睡眠时大脑把听觉从外部转向内部心跳",
+          "source": "Neuroscience News",
+          "summary": "洛桑大学 Marzia De Lucia 团队发现 REM 睡眠中大脑对外部声音的反应减弱，对心脏搏动声的反应增强——听觉优先级从外部环境切换到内部节律。这是首次在人类层面清晰量化'REM 期内感觉门控'的重定向。",
+          "tag": "S"
+        },
+        {
+          "title": "Communications Biology：REM 睡眠能量悖论——做梦让大脑能量流失",
+          "source": "SciTechDaily",
+          "summary": "Yusuke Takahashi 团队发现 REM 期间大脑能量消耗模式与清醒时接近，但恢复速率明显偏低——'做梦'本质是高能耗低回收过程。这从代谢角度解释了 REM 在 8 小时睡眠中的占比上限（约 20-25%）。",
+          "tag": "A"
+        },
+        {
+          "title": "Samsung Galaxy Ring 成为首款 FDA 过审睡眠呼吸暂停 OTC 智能戒指",
+          "source": "MobiHealthNews",
+          "summary": "三星 Galaxy Ring 拿到 FDA De Novo 认证，作为 OTC（非处方）睡眠呼吸暂停风险检测设备上市。这意味着消费者可在无医生处方前提下，用一枚戒指做 SA 筛查——是戒指赛道合规破圈的里程碑。",
+          "tag": "S"
+        },
+        {
+          "title": "Ozlo Sleepbuds 2 发布：前 Bose 工程师创业，279 美元 / 14 小时续航",
+          "source": "TechCrunch",
+          "summary": "前 Bose Sleepbuds 团队创立的 Ozlo 发布第二代睡眠耳塞，14 小时单次续航、279 美元定价，专攻侧睡舒适度+遮噪白噪音。路径和 Bose 不同——Bose 强生态、Ozlo 强内容订阅（冥想/ASMR 库）。",
+          "tag": "A"
+        },
+        {
+          "title": "NYT 评论：量化身体的硅谷健康焦虑（orthosomnia）",
+          "source": "NYT Opinion",
+          "summary": "NYT Opinion 发表关于'orthosomnia'（正交性失眠——因过度监测睡眠数据反而睡不好）的评论文章。这是 orthosomnia 概念首次破圈进入大众主流媒体，标志着反追踪叙事已经走出学术圈。",
+          "tag": "S"
+        },
+        {
+          "title": "Casio CRW-H001M-8 Ring Watch 1990 元中国上市",
+          "source": "Gizmochina",
+          "summary": "Casio 在中国上市首款戒指形态手表 CRW-H001M-8，售价 1990 元，主打计时+健康监测轻功能。和 Oura/三星的'健康监测主战场'定位不同，Casio 走'装饰+轻健康'路线——戒指品类的边界被进一步拉宽。",
+          "tag": "B"
+        },
+        {
+          "title": "瓦博科技三个月三轮融资，押注'神经意图大模型'",
+          "source": "网易科技 / 新京报",
+          "summary": "瓦博科技在三个月内完成天使轮、Pre-A、Pre-A+ 三轮融资，押注'神经意图大模型'方向——用 BCI 采集神经信号+大模型解码意图。对外口径是面向医疗康复和消费级 BCI 双线。",
+          "tag": "A"
+        },
+        {
+          "title": "慕思牵头成立东莞'数字人体与智慧睡眠创新联合体'，尹周平院士任首席科学家",
+          "source": "动脉网 / 中新网广东",
+          "summary": "慕思联合东莞市政府、华中科技大学尹周平院士团队，组建'数字人体与智慧睡眠创新联合体'。这是国内第一家床企牵头、院士领衔的睡眠研究院——床企开始做研究院。",
+          "tag": "A"
+        },
+        {
+          "title": "2026 中国睡眠经济白皮书：3 亿人睡眠障碍 / 市场规模 6500 亿元",
+          "source": "新睡眠 keesleep / 中国日报网",
+          "summary": "白皮书披露核心数据：中国睡眠障碍人群约 3 亿，睡眠经济市场规模 6500 亿元，预计 2030 年突破 1.2 万亿。覆盖睡眠家居、助眠科技、睡眠服务三大板块。",
+          "tag": "B"
+        }
+      ]
+    }
+  ]
+}
